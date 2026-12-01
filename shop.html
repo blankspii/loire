@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | NOIRÉ</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="announcement">
+    COMPLIMENTARY SHIPPING ON ORDERS OVER ₹5,000
+  </div>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html">NOIRÉ<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a class="active" href="shop.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="story.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="shop.html">⌕</a>
+      <a href="shop.html">Bag <span class="bag-count">0</span></a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <p class="eyebrow gold">THE NOIRÉ WARDROBE</p>
+      <h1>Considered <em>pieces.</em></h1>
+      <p>Discover the essentials, statements and everything in between.</p>
+    </section>
+
+    <section class="section-pad shop-section">
+
+      <div class="shop-toolbar">
+        <p>THE COLLECTION <span> / 06 PIECES</span></p>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="clothing">Clothing</button>
+          <button class="filter-btn" data-filter="evening">Evening</button>
+          <button class="filter-btn" data-filter="essentials">Essentials</button>
+        </div>
+      </div>
+
+      <div class="product-grid shop-grid">
+
+        <article class="product-card" data-category="clothing">
+          <a href="#">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85" alt="Black tailored blazer">
+              <span class="product-tag">BESTSELLER</span>
+            </div>
+          </a>
+          <div class="product-info">
+            <div>
+              <h3>The Sculpted Blazer</h3>
+              <p>Structured crepe · Onyx</p>
+            </div>
+            <strong>₹4,900</strong>
+          </div>
+          <button class="add-to-bag" data-name="The Sculpted Blazer">ADD TO BAG +</button>
+        </article>
+
+        <article class="product-card" data-category="evening">
+          <a href="#">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=85" alt="Elegant evening dress">
+            </div>
+          </a>
+          <div class="product-info">
+            <div>
+              <h3>The Column Dress</h3>
+              <p>Fluid satin · Noir</p>
+            </div>
+            <strong>₹5,600</strong>
+          </div>
+          <button class="add-to-bag" data-name="The Column Dress">ADD TO BAG +</button>
+        </article>
+
+        <article class="product-card" data-category="essentials">
+          <a href="#">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=900&q=85" alt="Minimal everyday outfit">
+            </div>
+          </a>
+          <div class="product-info">
+            <div>
+              <h3>The Everyday Form</h3>
+              <p>Soft tailoring · Sand</p>
+            </div>
+            <strong>₹3,200</strong>
+          </div>
+          <button class="add-to-bag" data-name="The Everyday Form">ADD TO BAG +</button>
+        </article>
+
+        <article class="product-card" data-category="clothing">
+          <a href="#">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=85" alt="Elegant long coat">
+              <span class="product-tag">NEW ARRIVAL</span>
+            </div>
+          </a>
+          <div class="product-info">
+            <div>
+              <h3>The Signature Coat</h3>
+              <p>Premium wool · Camel</p>
+            </div>
+            <strong>₹6,800</strong>
+          </div>
+          <button class="add-to-bag" data-name="The Signature Coat">ADD TO BAG +</button>
+        </article>
+
+        <article class="product-card" data-category="evening">
+          <a href="#">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&q=85" alt="Modern occasion dress">
+            </div>
+          </a>
+          <div class="product-info">
+            <div>
+              <h3>The After Dark Dress</h3>
+              <p>Evening satin · Black</p>
+            </div>
+            <strong>₹5,200</strong>
+          </div>
+          <button class="add-to-bag" data-name="The After Dark Dress">ADD TO BAG +</button>
+        </article>
+
+        <article class="product-card" data-category="essentials">
+          <a href="#">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Contemporary everyday fashion">
+            </div>
+          </a>
+          <div class="product-info">
+            <div>
+              <h3>The City Edit</h3>
+              <p>Modern classic · Neutral</p>
+            </div>
+            <strong>₹3,650</strong>
+          </div>
+          <button class="add-to-bag" data-name="The City Edit">ADD TO BAG +</button>
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="newsletter">
+      <p class="eyebrow gold">A NOTE FROM NOIRÉ</p>
+      <h2>Stay in <em>the know.</em></h2>
+      <p>New arrivals, considered edits and stories worth sharing.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit">SUBSCRIBE ↗</button>
+      </form>
+      <small class="form-message"></small>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="index.html">NOIRÉ<span>.</span></a>
+    <p>THE ART OF DRESSING, REDEFINED.</p>
+    <div class="footer-links">
+      <a href="shop.html">Shop</a>
+      <a href="collections.html">Collections</a>
+      <a href="story.html">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <small>© 2026 NOIRÉ STUDIO. CONCEPT BRAND / PORTFOLIO PROJECT.</small>
+  </footer>
+
+</body>
+</html>
